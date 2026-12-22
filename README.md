@@ -40,25 +40,17 @@ Please refer to the official product page for detailed compatibility and system 
 
 ![Transfer from Android to Android](android-to-android1.jpg)
 
-![Android to Android Transfer Process](android-to-android2.png)
-
 ### Android to iPhone
 
 ![Transfer from Android to iPhone](android-to-iphone1.jpg)
-
-![Android to iPhone Transfer Process](android-to-iphone2.jpg)
 
 ### iPhone to Android
 
 ![Transfer from iPhone to Android](iphone-to-android1.jpg)
 
-![iPhone to Android Transfer Process](iphone-to-android2.png)
-
 ### iPhone to iPhone
 
 ![Transfer from iPhone to iPhone](iphone-to-iphone1.jpg)
-
-![iPhone to iPhone Transfer Process](iphone-to-iphone2.jpg)
 
 ## Who Can Use It?
 
