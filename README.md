@@ -35,15 +35,11 @@ Transfer supported data from one Android device to another.
 
 ![Android to Android Transfer](android-to-android1.jpg)
 
-![Android to Android Transfer Process](android-to-android2.png)
-
 ### Android to iPhone
 
 Move compatible data from an Android device to an iPhone.
 
 ![Android to iPhone Transfer](android-to-iphone1.jpg)
-
-![Android to iPhone Transfer Process](android-to-iphone2.jpg)
 
 ### iPhone to Android
 
@@ -51,15 +47,11 @@ Transfer supported data from an iPhone to an Android device.
 
 ![iPhone to Android Transfer](iphone-to-android1.jpg)
 
-![iPhone to Android Transfer Process](iphone-to-android2.png)
-
 ### iPhone to iPhone
 
 Move supported data from an old iPhone to a new iPhone.
 
 ![iPhone to iPhone Transfer](iphone-to-iphone1.jpg)
-
-![iPhone to iPhone Transfer Process](iphone-to-iphone2.jpg)
 
 ## Common Use Cases
 
