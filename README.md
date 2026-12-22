@@ -3,6 +3,9 @@ Learn how to transfer data between Android and iOS devices with Coolmuster Mobil
 # Coolmuster Mobile Transfer
 
 Coolmuster Mobile Transfer is a desktop application that helps users transfer data between Android and iOS devices. It provides a straightforward way to migrate personal information when upgrading to a new smartphone, replacing an old device, or switching between mobile platforms.
+## Software Overview
+
+![Coolmuster Mobile Transfer Interface](mobile-transfer-scr.png)
 
 ## Key Features
 
